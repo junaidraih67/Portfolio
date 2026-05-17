@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: #fff;
+      text-decoration: none;
+      cursor: pointer;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 100px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    #home {
+      text-align: center;
+      margin-top: 80px;
+    }
+
+    #home h2 {
+      font-size: 2.5rem;
+      color: #38bdf8;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: #38bdf8;
+      color: #000;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #1e293b;
+      margin: 5px;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+    #home h2 {
+  color: #38bdf8; /* light blue */
+}
+
+#about h2 {
+  color: #facc15; /* yellow */
+}
+
+#skills h2 {
+  color: #4ade80; /* green */
+}
+
+#projects h2 {
+  color: #fb7185; /* pink/red */
+}
+
+#contact h2 {
+  color: #c084fc; /* purple */
+}
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #020617;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>MyPortfolio</h1>
+  <nav>
+    <a onclick="scrollToSection('home')">Home</a>
+    <a onclick="scrollToSection('about')">About</a>
+    <a onclick="scrollToSection('skills')">Skills</a>
+    <a onclick="scrollToSection('projects')">Projects</a>
+    <a onclick="scrollToSection('contact')">Contact</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>Hello, I'm Junaid Shahadat</h2>
+  <p>I am passionate about my work and solve real-world problems.</p>
+  <a href="#projects" class="btn">View My Work</a>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    My name is Junaid Shahadat. I am a passionate software engineer with little experience in building web applications
+    using modern technologies. I can also use Figma for the software design. I love coding and learning new things. I am seeking web applications using .net framework. 
+    I want to get experience to work with you so I can improve myself and your company as well. 
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Angular.js</span>
+    <span>C++</span>
+    <span>C# .NET (Learning)</span>
+    <span>Figma</span>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>Project One</h3>
+      <p>I have made Tic-Tac-Toe game. </p>
+    </div>
+    <div class="card">
+      <h3>Project Two</h3>
+      <p>I have made little Gas line System project.</p>
+    </div>
+    <div class="card">
+      <h3>Project Three</h3>
+      <p>I have made a calculator project for myself.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Me</h2>
+  <h3>Phone</h3>
+  <p>03140603839</p>
+  <p>03014821302</p>
+  <h3>Email</h3>
+  <p>junaidraih67@gmail.com</p>
+  <p>2023f-mulbsswe-066@mul.edu.pk</p>
+</section>
+<footer>
+  <p>© 2026 My Portfolio</p>
+</footer>
+
+<script>
+  function scrollToSection(id) {
+    document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+  }
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    alert("Message sent! (This is just a demo)");
+  }
+</script>
+
+</body>
+</html>
